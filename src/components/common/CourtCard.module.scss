@@ -1,0 +1,105 @@
+.courtCard {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-primary);
+  transition: all var(--transition-normal);
+  
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+  }
+  
+  .imageContainer {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    
+    .image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    
+    .imagePlaceholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--bg-secondary);
+      
+      .imagePlaceholderText {
+        color: var(--text-muted);
+        font-size: var(--font-size-sm);
+      }
+    }
+  }
+  
+  .info {
+    padding: var(--spacing-lg);
+    
+    .name {
+      font-size: var(--font-size-lg);
+      font-weight: var(--font-weight-semibold);
+      color: var(--text-primary);
+      margin-bottom: var(--spacing-xs);
+    }
+    
+    .location {
+      font-size: var(--font-size-sm);
+      color: var(--text-secondary);
+      margin-bottom: var(--spacing-xs);
+    }
+    
+    .type {
+      font-size: var(--font-size-sm);
+      color: var(--color-primary);
+      font-weight: var(--font-weight-medium);
+      margin-bottom: var(--spacing-md);
+    }
+    
+    .description {
+      font-size: var(--font-size-sm);
+      color: var(--text-secondary);
+      margin-bottom: var(--spacing-lg);
+      line-height: var(--line-height-relaxed);
+    }
+    
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-sm);
+      margin-bottom: var(--spacing-md);
+      
+      .bookButton {
+        width: 100%;
+      }
+      
+      .detailsButton {
+        width: 100%;
+      }
+    }
+    
+    .currentBooking {
+      padding: var(--spacing-md);
+      background-color: var(--booking-available);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-primary);
+      
+      h4 {
+        margin: 0 0 var(--spacing-xs) 0;
+        font-size: var(--font-size-md);
+        font-weight: var(--font-weight-medium);
+      }
+      
+      p {
+        margin: 0;
+        font-size: var(--font-size-sm);
+        color: var(--text-secondary);
+      }
+    }
+  }
+}

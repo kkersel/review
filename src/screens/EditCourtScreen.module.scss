@@ -1,0 +1,79 @@
+.editCourtScreen {
+  padding: 20px;
+  max-width: 600px;
+ margin: 0 auto;
+  min-height: 100vh;
+ background-color: var(--background-color);
+
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--border-color);
+
+    h2 {
+      margin: 0;
+      color: var(--text-color);
+      font-size: 1.5rem;
+    }
+
+    .spacer {
+      width: 60px; // Ширина кнопки "Назад"
+    }
+ }
+
+  .content {
+    .loading {
+      text-align: center;
+      padding: 40px;
+      color: var(--text-secondary-color);
+    }
+
+    .unauthorized {
+      text-align: center;
+      padding: 40px;
+
+      h3 {
+        color: var(--text-color);
+        margin-bottom: 15px;
+      }
+
+      p {
+        color: var(--text-secondary-color);
+        margin-bottom: 20px;
+      }
+    }
+
+    .form {
+      .statusInfo {
+        margin: 15px 0;
+        padding: 10px;
+        background-color: var(--card-background);
+        border-radius: 8px;
+
+        p {
+          margin: 0;
+          font-weight: 500;
+          color: var(--text-color);
+
+          .active {
+            color: var(--success-color);
+          }
+
+          .inactive {
+            color: var(--error-color);
+          }
+        }
+      }
+
+      .actions {
+        display: flex;
+        gap: 15px;
+        margin-top: 30px;
+        justify-content: space-between;
+      }
+    }
+  }
+}

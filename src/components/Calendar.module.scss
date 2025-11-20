@@ -1,0 +1,87 @@
+.calendar {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-md);
+  border: 1px solid var(--border-primary);
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+    
+    h3 {
+      margin: 0;
+      font-size: var(--font-size-lg);
+    }
+    
+    .navButton {
+      background: none;
+      border: none;
+      font-size: var(--font-size-lg);
+      cursor: pointer;
+      color: var(--text-primary);
+      padding: var(--spacing-xs);
+      border-radius: var(--radius-sm);
+      
+      &:hover {
+        background-color: var(--bg-secondary);
+      }
+    }
+  }
+  
+  .weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    margin-bottom: var(--spacing-sm);
+    
+    .weekday {
+      text-align: center;
+      font-weight: var(--font-weight-medium);
+      color: var(--text-muted);
+      padding: var(--spacing-xs);
+      font-size: var(--font-size-sm);
+    }
+  }
+  
+  .days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: var(--spacing-xs);
+    
+    .day {
+      aspect-ratio: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: none;
+      background: none;
+      cursor: pointer;
+      border-radius: var(--radius-round);
+      font-size: var(--font-size-sm);
+      color: var(--text-primary);
+      transition: all var(--transition-fast);
+      
+      &:hover:not(:disabled) {
+        background-color: var(--bg-secondary);
+      }
+      
+      &.selected {
+        background-color: var(--color-primary);
+        color: var(--text-white);
+      }
+      
+      &.disabled {
+        color: var(--text-muted);
+        cursor: not-allowed;
+        opacity: 0.5;
+      }
+      
+      &:disabled {
+        color: var(--text-muted);
+        cursor: not-allowed;
+        opacity: 0.5;
+      }
+    }
+  }
+}

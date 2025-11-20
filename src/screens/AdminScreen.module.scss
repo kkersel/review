@@ -1,0 +1,174 @@
+.adminScreen {
+  padding: var(--spacing-md);
+  max-width: var(--max-width-lg);
+  margin: 0 auto;
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+  
+  h2 {
+    color: var(--text-primary);
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-semibold);
+    margin: 0;
+    flex: 1;
+    text-align: center;
+  }
+  
+  .backButton {
+    min-width: 80px;
+  }
+  
+  .spacer {
+    min-width: 80px;
+  }
+}
+
+.adminControls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+.section {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  border: 1px solid var(--border-primary);
+  box-shadow: var(--shadow-sm);
+  
+  .sectionHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+    
+    h3 {
+      color: var(--text-primary);
+      font-size: var(--font-size-lg);
+      font-weight: var(--font-weight-medium);
+      margin: 0;
+    }
+  }
+}
+
+.locationsList,
+.courtsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.locationItem,
+.courtItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md);
+  background-color: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-primary);
+  
+  .locationInfo,
+  .courtInfo {
+    flex: 1;
+    
+    h4 {
+      color: var(--text-primary);
+      font-size: var(--font-size-md);
+      font-weight: var(--font-weight-semibold);
+      margin: 0 0 var(--spacing-xs) 0;
+    }
+    
+    p {
+      color: var(--text-secondary);
+      font-size: var(--font-size-sm);
+      margin: var(--spacing-xs) 0;
+      line-height: var(--line-height-relaxed);
+    }
+  }
+  
+  .locationActions,
+  .courtActions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+    margin-left: var(--spacing-md);
+  }
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-md);
+  
+  .statItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-sm);
+    background-color: var(--bg-secondary);
+    border-radius: var(--radius-md);
+    
+    span:first-child {
+      color: var(--text-secondary);
+      font-weight: var(--font-weight-medium);
+    }
+    
+    span:last-child {
+      color: var(--text-primary);
+      font-weight: var(--font-weight-semibold);
+    }
+  }
+}
+
+.modalContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  
+  .modalActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-lg);
+  }
+}
+
+.unauthorized {
+  text-align: center;
+  padding: var(--spacing-xl) 0;
+  
+  h3 {
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-md);
+  }
+  
+  p {
+    color: var(--text-secondary);
+    margin-bottom: var(--spacing-lg);
+  }
+}
+
+@media (min-width: 768px) {
+  .adminScreen {
+    padding: var(--spacing-lg);
+  }
+  
+  .header {
+    h2 {
+      margin-left: 60px;
+      margin-right: 60px;
+    }
+  }
+  
+  .adminControls {
+    gap: var(--spacing-xxl);
+  }
+}

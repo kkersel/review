@@ -1,0 +1,67 @@
+.snackbar {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10000;
+  min-width: 300px;
+ max-width: 90vw;
+  padding: 16px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  opacity: 0;
+  transform: translate(-50%, 20px);
+  
+  &.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+  
+  &.closing {
+    opacity: 0;
+    transform: translate(-50%, 20px);
+  }
+  
+  &.info {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-primary);
+    color: var(--text-primary);
+  }
+  
+  &.success {
+    background-color: #4caf50;
+    color: white;
+  }
+  
+ &.error {
+    background-color: #f44336;
+    color: white;
+  }
+  
+  &.warning {
+    background-color: #ff9800;
+    color: white;
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.message {
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-sm);
+  margin-bottom: 4px;
+}
+
+.swipeHint {
+  font-size: var(--font-size-xs);
+  opacity: 0.8;
+  align-self: flex-end;
+}

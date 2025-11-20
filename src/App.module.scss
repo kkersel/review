@@ -1,0 +1,41 @@
+.app {
+  min-height: 100vh;
+ display: flex;
+ flex-direction: column;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.authContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+ background-color: #f0f2f5;
+  padding: 20px;
+  
+  .authContent {
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    
+    h1 {
+      margin-bottom: 16px;
+      color: #1890ff;
+    }
+    
+    p {
+      margin-bottom: 24px;
+      color: #666666;
+    }
+  }
+}

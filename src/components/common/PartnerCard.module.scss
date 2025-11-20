@@ -1,0 +1,123 @@
+.partnerCard {
+  display: flex;
+  align-items: center;
+  padding: var(--spacing-md);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--spacing-sm);
+  transition: all var(--transition-normal);
+  
+  &:hover {
+    background-color: var(--bg-secondary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+  }
+  
+  .avatarContainer {
+    margin-right: var(--spacing-md);
+    
+    .avatar {
+      width: var(--width-avatar-md);
+      height: var(--width-avatar-md);
+      border-radius: var(--radius-round);
+      object-fit: cover;
+    }
+    
+    .avatarPlaceholder {
+      width: var(--width-avatar-md);
+      height: var(--width-avatar-md);
+      border-radius: var(--radius-round);
+      background-color: var(--bg-secondary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      font-weight: var(--font-weight-semibold);
+    }
+  }
+  
+  .userInfo {
+    flex: 1;
+    
+    .name {
+      font-weight: var(--font-weight-semibold);
+      color: var(--text-primary);
+      margin-bottom: var(--spacing-xs);
+    }
+    
+    .username {
+      font-size: var(--font-size-sm);
+      color: var(--color-primary);
+      margin-bottom: var(--spacing-xs);
+    }
+    
+    .ntrpLevel {
+      font-size: var(--font-size-sm);
+      color: var(--text-muted);
+      margin-bottom: var(--spacing-xs);
+    }
+    
+    .description {
+      font-size: var(--font-size-sm);
+      color: var(--text-secondary);
+      line-height: var(--line-height-relaxed);
+    }
+  }
+  
+  .messageButton {
+    margin-left: var(--spacing-md);
+  }
+}
+
+// Стили для скелетонов
+.avatarSkeleton {
+  width: var(--width-avatar-md);
+  height: var(--width-avatar-md);
+  border-radius: var(--radius-round);
+  background-color: var(--bg-secondary);
+  margin-right: var(--spacing-md);
+}
+
+.userInfoSkeleton {
+  flex: 1;
+  
+  .nameSkeleton {
+    height: var(--font-size-lg);
+    width: 120px;
+    background-color: var(--bg-secondary);
+    border-radius: var(--radius-sm);
+    margin-bottom: var(--spacing-xs);
+  }
+  
+  .usernameSkeleton {
+    height: var(--font-size-sm);
+    width: 80px;
+    background-color: var(--bg-secondary);
+    border-radius: var(--radius-sm);
+    margin-bottom: var(--spacing-xs);
+  }
+  
+  .ntrpSkeleton {
+    height: var(--font-size-sm);
+    width: 100px;
+    background-color: var(--bg-secondary);
+    border-radius: var(--radius-sm);
+    margin-bottom: var(--spacing-xs);
+  }
+  
+  .descriptionSkeleton {
+    height: var(--font-size-sm);
+    width: 100%;
+    background-color: var(--bg-secondary);
+    border-radius: var(--radius-sm);
+  }
+}
+
+.actionSkeleton {
+  width: 70px;
+  height: 36px;
+  background-color: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  margin-left: var(--spacing-md);
+}
